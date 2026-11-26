@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+langchain
+langchain-google-genai
+deepagents
+requests
+fpdf2
