@@ -1,0 +1,7 @@
+streamlit>=1.50
+requests
+fpdf2>=2.7
+python-dotenv
+langchain
+langchain-google-genai
+deepagents
